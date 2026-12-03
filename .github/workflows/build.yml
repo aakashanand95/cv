@@ -1,0 +1,50 @@
+name: Build and publish CV
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compile main.tex
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: main.tex
+
+      - name: Prepare site
+        run: |
+          mkdir -p public
+          cp main.pdf public/Curriculum_Vitae_Aakash_Anand.pdf
+          cat > public/index.html <<'HTML'
+          <!doctype html><meta charset="utf-8"><title>Aakash Anand - CV</title>
+          <meta http-equiv="refresh" content="0; url=Curriculum_Vitae_Aakash_Anand.pdf">
+          <a href="Curriculum_Vitae_Aakash_Anand.pdf">Curriculum Vitae (PDF)</a>
+          HTML
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
