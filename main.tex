@@ -1,0 +1,122 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+
+\usepackage{standalone}
+\moderncvstyle{classic}
+\moderncvcolor{blue}
+\usepackage{lipsum}
+\usepackage[scale=0.85]{geometry}
+\setlength{\hintscolumnwidth}{3cm}
+\usepackage[utf8]{inputenc}
+\usepackage{booktabs}
+% \usepackage{fontawesome} % COMMENTED OUT - conflicts with fontawesome5
+\usepackage{marvosym}
+\usepackage{fontawesome5}
+
+\firstname{Aakash}
+\familyname{Anand}
+\title{Curriculum Vitae}
+% phones and email are listed in \extrainfo below so they stack neatly
+%\mobile{}
+%\email{}
+\extrainfo{Postdoctoral Researcher, Department of Plant Sciences and Genetics\\Hebrew University of Jerusalem, Rehovot, Israel\\\Mobilefone~+972~50-436-1476\\\Mobilefone~+91~7028454346\\\Letter~\href{mailto:aakash.anand@mail.huji.ac.il}{aakash.anand@mail.huji.ac.il}\\\faGlobe\ \href{https://aakashanand95.github.io/}{aakashanand95.github.io} \quad \faOrcid\ \href{https://orcid.org/0000-0002-5362-9086}{0000-0002-5362-9086}\\\faLinkedin\ \href{https://www.linkedin.com/in/aakash-anand-627765370}{aakash-anand-627765370}}
+
+\newcommand{\cvdoublecolumn}[2]{
+\cvitem[.75em]{}{
+\begin{minipage}[t]{0.48\maincolumnwidth}#1\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\maincolumnwidth}#2\end{minipage}
+}}
+
+\begin{document}
+
+\makecvtitle
+
+\section{Professional Summary}
+\cvitem{}{PhD in Statistical Physics from the Indian Institute of Science Education and Research (IISER) Pune, specializing in non-equilibrium statistical mechanics, stochastic processes, and transport phenomena in confined micro- and nanoscale systems. Experienced in analytical modeling and computational simulation of Brownian motion, fluid transport, and hydrodynamic ratcheting in microfluidic and nanofluidic systems. Currently a Postdoctoral Researcher at the Hebrew University of Jerusalem, developing theoretical and computational models of evolutionary dynamics in plant self-incompatibility, with broad interests in statistical physics, soft matter, and biological transport.}
+
+\section{Personal Profile}
+\cvitem{Nationality}{Indian}
+\cvitem{Languages}{Hindi (fluent), English (fluent), Hebrew (basic, currently learning)}
+
+\section{Postdoctoral Research}
+
+\cventry{Jul 2026--present}{Postdoctoral Researcher}{Faculty of Agriculture, Hebrew University of Jerusalem (HUJI), Rehovot, Israel}{Dr. Tamar Friedlander (supervisor)}{Theoretical and computational evolutionary biology of plant self-incompatibility; developing population-based models and simulations to examine the evolution and diversity of S-alleles and compatibility classes, and the effects of population structure on their maintenance compared with panmictic populations}{}
+
+\section{Education}
+
+\cventry{2019--2026}{PhD in Non-equilibrium Statistical Mechanics}{Indian Institute of Science Education and Research (IISER), Pune, India}{Supervisor: Prof. Arijit Bhattacharyay}{Thesis: Investigation of fluid and particle transport in soft undulating micro- and nanochannels}{}
+\cventry{2017--2019}{Master of Science in Physics}{Indian Institute of Science Education and Research (IISER), Pune, India}{}{}{}
+\cventry{2014--2017}{Bachelor of Science (Physics Hons.)}{Sri Venkateswara College, Delhi University, Delhi, India}{}{Second rank holder; Certificate of Merit for academic excellence}{}
+
+\section{Publications}
+
+\cvitem{1.}{\textbf{Room Temperature Flashing Ratcheting in Nanochannels}. \textit{Aakash Anand}, A. Bhattacharyay. \textit{Physica A: Statistical Mechanics and Its Applications}, 626 (2023): 128889. DOI: \href{https://doi.org/10.1016/j.physa.2023.128889}{10.1016/j.physa.2023.128889}}
+
+\cvitem{2.}{\textbf{Flow Cross-overs Under Surface Fluctuations in Cylindrical Nanochannels}. \textit{Aakash Anand}, A. Bhattacharyay. \textit{Physics Letters A}, 2025, Article No. 130676. DOI: \href{https://doi.org/10.1016/j.physleta.2025.130676}{10.1016/j.physleta.2025.130676}}
+
+\cvitem{3.}{\textbf{Hydrodynamic Ratchet for Tracer Transport in a Soft Microchannel: A Detailed Analysis}. \textit{Aakash Anand}, A. Bhattacharyay. Accepted for publication in \textit{The European Physical Journal E} (2026).}
+
+\section{Research Experience}
+
+\cvitem{1.}{\textbf{Computational study of overdamped dynamics of a Brownian particle in nanochannels with undulating walls.}}
+\cvitem{}{Investigated ratcheting transport phenomena, studied the efficiency of the ratcheting process, and analyzed the effects of physical parameters such as temperature on transport behavior.}
+
+\cvitem{2.}{\textbf{Theoretical study of surface-fluctuation driven fluid flow in nanotubes.}}
+\cvitem{}{Developed perturbation analysis for low Reynolds number flow, distinguishing surface-driven flow from bulk flow under pressure head in cylindrical nanochannels.}
+
+\cvitem{3.}{\textbf{Computational study of Gene Regulatory Networks in EMT.}}
+\cvitem{}{Modeled gene regulatory circuits involved in Epithelial to Mesenchymal Transition (EMT) and analyzed conditions for pattern formation and multistability in the system.}
+
+\cvitem{4.}{\textbf{Theoretical and computational investigation of transport in soft microchannels.}}
+\cvitem{}{Designed a "hydrodynamic ratchet" model where the fluid flow itself, not an external potential, acts as the transport mechanism.}
+
+\cvitem{5.}{\textbf{Biomolecular condensates and liquid--liquid phase separation.}}
+\cvitem{}{Worked on biomolecular condensates and liquid--liquid phase separation (LLPS) in biologically relevant systems. Developed reaction--diffusion and Cahn--Hilliard-type continuum frameworks to model condensate formation, coarsening dynamics, and size distributions, with emphasis on non-equilibrium effects and stochastic fluctuations.}
+
+\section{Computational and Technical Skills}
+
+\cvitem{Programming}{Python, Fortran (OpenMP parallelization)}
+\cvitem{High-performance computing}{Large-scale simulations on computing clusters and supercomputers}
+\cvitem{Stochastic modeling}{Stochastic differential equations (It\^o and Stratonovich), Langevin dynamics, Monte Carlo methods, Gillespie algorithm, mean first passage times, stochastic gene expression}
+\cvitem{Simulation methods}{Molecular dynamics, polymer dynamics, Multiparticle Collision Dynamics (MPCD), symplectic integrators (leap-frog, Verlet)}
+\cvitem{Numerical methods}{Finite difference solvers for incompressible Navier--Stokes equations, Lattice Boltzmann Method, Finite Element Method, Laplace/Poisson solvers, upwind, Lax--Wendroff and MacCormack schemes, spectral methods}
+\cvitem{Analytical methods}{Perturbation and singular perturbation theory, multiple-scale analysis, statistical mechanics, fluid dynamics, statistical data analysis}
+\cvitem{Machine learning}{Physics-Informed Neural Networks (PINNs) for ordinary and partial differential equations}
+\cvitem{Software \& tools}{Git, Linux, \LaTeX/Overleaf, Jupyter Notebook, Mathematica}
+
+\section{Fellowships, Awards \& Academic Achievements}
+
+\cvitem{2020--2025}{Research fellowship, Council of Scientific \& Industrial Research (CSIR), India (Grant No. 09/936(0296)/2021-EMR-I).}
+\cvitem{2018}{Qualified CSIR-NET (Council of Scientific and Industrial Research -- National Eligibility Test), June 2018, with Rank 59.}
+\cvitem{2017}{Qualified JEST (Joint Entrance Screening Test) with Rank 91.}
+\cvitem{2017}{Qualified IIT-JAM (Joint Admission Test for Masters) with Rank 319.}
+\cvitem{2017}{Second Rank Holder, B.Sc. Physics Hons., University of Delhi (South Campus).}
+\cvitem{2017}{Certificate of Merit for academic excellence in B.Sc. Physics Hons.}
+
+\section{Teaching Assistantship}
+
+\cvitem{Fall 2019}{\textbf{Introductory Mechanics (PH1113)}, first-year BS-MS students, IISER Pune (Dr. Sudarshan Ananth and Dr. Mukul Kabir).}
+\cvitem{Spring 2020}{\textbf{Introductory Electricity and Magnetism (PH1213)}, first-year BS-MS students, IISER Pune (Dr. Diptimoy Ghosh).}
+\cvitem{Fall 2020}{\textbf{Gravitation and Cosmology (PHY351)}, third-year BS-MS students, IISER Pune (Dr. Suneeta Varadrajan).}
+
+\section{Seminars and Conferences Attended}
+
+\cvitem{2019}{SERB School on Non-linear Dynamics 2019, Indian Institute of Technology (IIT), Patna, India.}
+\cvitem{2020}{Bangalore School on Statistical Physics XI, International Centre for Theoretical Sciences (ICTS), Bangalore, India.}
+\cvitem{2022}{Conference on Nonlinear Systems and Dynamics (CNSD) 2022, Indian Institute of Science Education and Research (IISER), Pune, India.}
+\cvitem{2023}{Perspectives in Non-Linear Dynamics 2023, Indian Institute of Technology (IIT), Madras, India.}
+\cvitem{2023}{Complexity and Non-Linear Dynamics in STEM 2023, Indian Institute of Technology (IIT), Hyderabad, India.}
+\cvitem{2023}{International Conference on Non-Linear Science and Applications 2023, Indian Institute of Technology (IIT), Bhubaneswar, India.}
+\cvitem{2024}{Data Dynamics Summit 2024, Indian Institute of Science Education and Research (IISER), Pune, India.}
+
+\section{Referees}
+
+\cvitem{1.}{\textbf{Dr. Tamar Friedlander} (Postdoctoral Supervisor)\newline Senior Lecturer (Assistant Professor), Principal Investigator, Faculty of Agriculture, Hebrew University of Jerusalem, Rehovot, Israel\newline Email: \href{mailto:tamar.friedlander@mail.huji.ac.il}{tamar.friedlander@mail.huji.ac.il} \quad Phone: +972-(0)8-9489262}
+
+\cvitem{2.}{\textbf{Prof. Arijit Bhattacharyay} (PhD Supervisor)\newline Professor, Department of Physics, IISER Pune\newline Email: \href{mailto:a.bhattacharyay@iiserpune.ac.in}{a.bhattacharyay@iiserpune.ac.in} \quad Phone: +91-20-25908095}
+
+\cvitem{3.}{\textbf{Dr. Bijay Kumar Agarwalla}\newline Associate Professor, Department of Physics, IISER Pune\newline Email: \href{mailto:bijay@iiserpune.ac.in}{bijay@iiserpune.ac.in} \quad Phone: +91-20-25908481}
+
+\cvitem{4.}{\textbf{Prof. Sagar Chakraborty}\newline Professor, Department of Physics, IIT Kanpur\newline Email: \href{mailto:sagarc@iitk.ac.in}{sagarc@iitk.ac.in} \quad Phone: +91-512-259-6584}
+
+\end{document}
